@@ -1,0 +1,46 @@
+# Amazon Q
+.amazonq/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.dist/
+
+# ML models (large binary files)
+*.pkl
+*.h5
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite build
+app/frontend/dist/
+FRONTEND/.dist/
+
+# Database
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Optuna / CatBoost logs
+catboost_info/
+FRONTEND/catboost_info/
+
+# Uploaded data (large)
+app/backend/data/uploaded.csv
+app/backend/data/ml_dataset.csv
