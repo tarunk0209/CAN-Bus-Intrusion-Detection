@@ -44,3 +44,7 @@ FRONTEND/catboost_info/
 # Uploaded data (large)
 app/backend/data/uploaded.csv
 app/backend/data/ml_dataset.csv
+
+# Large dataset CSV files
+datasets csv/
+*.csv
