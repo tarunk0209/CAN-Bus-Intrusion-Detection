@@ -259,11 +259,7 @@ Uses the **CAN-Intrusion Dataset** — a publicly available benchmark dataset fo
 
 ---
 
-## 📄 License
 
-This project is licensed under the MIT License.
-
----
 
 <div align="center">
 Made with ❤️ for Vehicle Cybersecurity
